@@ -23,10 +23,10 @@
     "readme-comment": "tsx ./bin/documentation/post-readme-comment.ts"
   },
   "dependencies": {
-    "@ai-sdk/google": "^4.0.148",
-    "@ai-sdk/react": "^4.0.213",
+    "@ai-sdk/google": "^4.0.149",
+    "@ai-sdk/react": "^4.0.218",
     "@vercel/speed-insights": "^2.1.1",
-    "ai": "^7.1.17",
+    "ai": "^7.1.22",
     "bootstrap-icons": "^1.13.2",
     "drizzle-orm": "^0.45.4",
     "next": "^16.5.3",
@@ -54,7 +54,7 @@
     "@types/react-dom": "^19",
     "@vickbk/ci-tools": "^0.2.1",
     "@vickbk/tests": "^0.2.4",
-    "@vitejs/plugin-react": "^6.3.1",
+    "@vitejs/plugin-react": "^6.4.0",
     "@vitest/coverage-v8": "^5.1.2",
     "dotenv": "^18.0.10",
     "dotenv-cli": "^11.1.0",
@@ -67,7 +67,7 @@
     "msw": "^3.0.13",
     "tsx": "^4.23.16",
     "typescript": "^6",
-    "typescript-eslint": "^8.77.0",
+    "typescript-eslint": "^8.79.0",
     "vitest": "^5.1.2"
   }
 }
